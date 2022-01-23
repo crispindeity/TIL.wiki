@@ -5,8 +5,8 @@
     ```java
     // 추상클래스(미완성 클래스)
     abstract class Player {
-    		abstract void play(int pos); // 추상메서드(몸통이 없는 미완성 메서드)
-    		abstract void stop();
+		abstract void play(int pos); // 추상메서드(몸통이 없는 미완성 메서드)
+		abstract void stop();
     }
     ```
     
@@ -15,8 +15,8 @@
     
     ```java
     class AudioPlayer extends Player {
-    		void play(int pos) { /* ... */ }
-    		void stop() { /* ... */ }
+		void play(int pos) { /* ... */ }
+		void stop() { /* ... */ }
     }
     ```
     
@@ -40,20 +40,21 @@ Calendar cal = Calendar.getInstance(); // 추상적
 
 ```java
 public static Calendar getInstance(Locale aLocale) {
-		return createCalendar(TimeZone.getDefault(), aLocale);
+	return createCalendar(TimeZone.getDefault(), aLocale);
 }
 private static Calendar createCalendar(TimeZone zone, Local aLocale) {
-		if (caltype != null) {
-				switch (caltype) {
-				case "buddhist"
-						cal = new BuddhistCalendar(zone, aLocale);
-						breaka
-				case "japanese"
-						cal = new JapaneseImperialCalendar(zone, aLocale);
-						break;
-				case "gregory"
-						cal = new GregorianCalendar(zone, aLocale);
-						break;
+	if (caltype != null) {
+		switch (caltype) {
+		case "buddhist"
+			cal = new BuddhistCalendar(zone, aLocale);
+			breaka
+		case "japanese"
+			cal = new JapaneseImperialCalendar(zone, aLocale);
+			break;
+		case "gregory"
+			cal = new GregorianCalendar(zone, aLocale);
+			break;
+}
 ```
 
 - caltype에 따른 다른 객체생성을 반환
